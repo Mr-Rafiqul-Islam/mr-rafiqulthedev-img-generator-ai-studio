@@ -64,8 +64,7 @@ A fully functional AI image generation app built with **React (Vite)** and **Tai
 | Tailwind CSS    | Styling & Responsive Design      |
 | JavaScript (ES6)| Application Logic                |
 | REST API        | Image Generation (Pollinations)  |
-| `useState`      | State Management                 |
-| Custom Routing  | Manual route switching using state |
+| React lightbox  | For View Image Perfectly and Largely |
 | Custom Hooks    | Kepp All Business Logic clean and separated |
 
 ---
