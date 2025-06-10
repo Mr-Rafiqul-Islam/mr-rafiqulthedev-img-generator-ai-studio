@@ -59,6 +59,8 @@ export default function DownloadPage() {
                 </div>
               </div>
             ))}
+
+            {/* extra feature added */}
             <Lightbox
               open={open}
               close={() => setOpen(false)}

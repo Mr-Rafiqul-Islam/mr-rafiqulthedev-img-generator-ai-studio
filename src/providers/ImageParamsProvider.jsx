@@ -9,7 +9,7 @@ export default function ImageParamsProvider({ children }) {
   const [height, setHeight] = useState(1024);
   const [width, setWidth] = useState(1024);
 
-  // Memoized value for ImageParamsContext
+  // Memoized value 
   const imageParamsValue = useMemo(
     () => ({
       prompt,

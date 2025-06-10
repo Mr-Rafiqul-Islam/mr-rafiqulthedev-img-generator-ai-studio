@@ -1,6 +1,9 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { DownloadedImagesContext } from "../context";
 const LOCAL_STORAGE_KEY = "downloadedImages";
+
+
+
 export default function DownloadedImageProvider({ children }) {
 
   const [downloadedImages, setDownloadedImages] = useState(() => {
@@ -16,7 +19,7 @@ export default function DownloadedImageProvider({ children }) {
     }
   });
 
-  // Effect to save downloadedImages to localStorage whenever it changes
+  // For saving downloadedImages to localStorage
   useEffect(() => {
     try {
       localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(downloadedImages));
@@ -26,10 +29,10 @@ export default function DownloadedImageProvider({ children }) {
   }, [downloadedImages]);
 
 
-  // Memoized value for DownloadedImagesContext
+  // For Adding img into the DownloadedImagesContext 
   const addDownloadedImage = useCallback((image) => {
     setDownloadedImages((prevImages) => {
-      // Check if an image with the same src (URL) already exists to prevent duplicates
+      // Checking if an image with the same src (URL) already exists to prevent duplicates
       const isDuplicate = prevImages.some((img) => img.src === image.src);
       if (!isDuplicate) {
         return [
@@ -48,7 +51,7 @@ export default function DownloadedImageProvider({ children }) {
     }),
     [downloadedImages, addDownloadedImage]
   );
-  
+
   return (
     <DownloadedImagesContext.Provider value={downloadedImagesValue}>
       {children}

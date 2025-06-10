@@ -69,6 +69,7 @@ export default function ImagesResult() {
             Generating images... Please wait.
           </div>
         )}
+        {/* extra feature */}
         <Lightbox
               open={open}
               close={() => setOpen(false)}

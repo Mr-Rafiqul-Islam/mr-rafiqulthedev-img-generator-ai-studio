@@ -6,7 +6,7 @@ export default function ImageGenerationStateProvider({children}) {
     const [isGenerating, setIsGenerating] = useState(false);
     const [generationError, setGenerationError] = useState(null);
 
-    // Memoized value for ImageGenerationStateContext
+    // Memoized value
     const imageGenerationStateValue = useMemo(() => ({
         generatedImages, setGeneratedImages,
         isGenerating, setIsGenerating,
