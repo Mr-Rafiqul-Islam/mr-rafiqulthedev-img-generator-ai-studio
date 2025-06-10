@@ -3,6 +3,7 @@ import { useDownload, useDownloadedImages } from "../hooks";
 import DownloadIcon from "../assets/icons/DownloadIcon";
 import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
+import SectionHeading from "../components/SectionHeading";
 
 export default function DownloadPage() {
   const { handleDownload } = useDownload();
@@ -18,9 +19,7 @@ export default function DownloadPage() {
   return (
     <main className="relative z-10">
       {/* Welcome Message */}
-      <h2 className="text-4xl font-bold mb-8">
-        Downloaded <span className="text-2xl">👋</span>
-      </h2>
+      <SectionHeading text="Downloaded"/>
       {/* Image Presets Section */}
       <div>
         {downloadedImages.length === 0 ? (
