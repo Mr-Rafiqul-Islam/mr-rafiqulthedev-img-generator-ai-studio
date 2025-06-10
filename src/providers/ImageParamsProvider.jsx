@@ -5,7 +5,7 @@ export default function ImageParamsProvider({ children }) {
 
   const [prompt, setPrompt] = useState("");
   const [selectedModel, setSelectedModel] = useState("");
-  
+  const [noLogo, setNoLogo] = useState(false);
   const [height, setHeight] = useState(1024);
   const [width, setWidth] = useState(1024);
 
@@ -16,6 +16,8 @@ export default function ImageParamsProvider({ children }) {
       setPrompt,
       selectedModel,
       setSelectedModel,
+      noLogo,
+      setNoLogo,
       height,
       setHeight,
       width,
@@ -26,6 +28,8 @@ export default function ImageParamsProvider({ children }) {
       setPrompt,
       selectedModel,
       setSelectedModel,
+      noLogo,
+      setNoLogo,
       height,
       setHeight,
       width,

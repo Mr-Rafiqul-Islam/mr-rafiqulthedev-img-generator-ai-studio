@@ -1,5 +1,6 @@
 import React, { useCallback, useMemo } from "react";
 import { useImageModels, useImageParams } from "../../hooks";
+import ToggleSwitch from "../ToggleSwitch";
 
 export default function AdvanceSettings() {
   const {
@@ -135,6 +136,14 @@ export default function AdvanceSettings() {
           </div>
         </div>
         {/* No Logo Toggle */}
+        <div>
+          <label className="block text-sm font-medium text-zinc-700 mb-2">
+            Want Without WaterMark?
+          </label>
+          <div className="flex flex-wrap gap-2 items-center">
+            <ToggleSwitch/>
+          </div>
+        </div>
       </div>
     </div>
   );

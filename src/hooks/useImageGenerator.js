@@ -8,7 +8,7 @@ const REQUEST_INTERVAL_MS = 5500;
 
 // Hook to handle image generation logic
 export const useImageGenerator = () => {
-  const { prompt, selectedModel, height, width } = useImageParams();
+  const { prompt, selectedModel, height, width, noLogo } = useImageParams();
   const { setGeneratedImages, setIsGenerating, setGenerationError } =
     useImageGenerationState();
 
@@ -54,7 +54,7 @@ export const useImageGenerator = () => {
           prompt
         )}?model=${encodeURIComponent(
           selectedModel
-        )}&width=${width}&height=${height}&seed=${randomSeed}`;
+        )}&width=${width}&height=${height}&seed=${randomSeed}&nologo=${noLogo}`;
 
         let imageResult;
         try {
@@ -90,6 +90,7 @@ export const useImageGenerator = () => {
     [
       prompt,
       selectedModel,
+      noLogo,
       height,
       width,
       fetchWithTimeout,
