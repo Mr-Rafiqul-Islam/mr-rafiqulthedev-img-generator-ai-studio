@@ -136,6 +136,7 @@ export default function AdvanceSettings() {
           </div>
         </div>
         {/* No Logo Toggle */}
+        {/* Extra Features */}
         <div>
           <label className="block text-sm font-medium text-zinc-700 mb-2">
             Want Without WaterMark?
