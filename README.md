@@ -12,6 +12,8 @@ A fully functional AI image generation app built with **React (Vite)** and **Tai
 
 ## 🚀 Live Preview ([Demo](https://mr-rafiqulthedev-ai-image-generator.vercel.app/))
 
+![AI Image Generator Application](/public/Demo.png) 
+
 ---
 
 ## ✨ Key Features
