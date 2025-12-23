@@ -1,4 +1,4 @@
-# 🖼️ AI Image Generator with Pollinations API - Batch 3 (Assignment 4)
+# 🖼️ AI Image Generator with Pollinations API
 
 A fully functional AI image generation app built with **React (Vite)** and **Tailwind CSS**, using **state-based routing** and no external router library. Users can generate images from prompts using the **Pollinations AI API**, apply advanced settings, download generated images, and view download history — all using custom state management with `useState`, `useEffect`, `useContext`,`useMemo`, and **Custom Hooks**.
 
@@ -78,7 +78,7 @@ Make sure you have **Node.js** installed on your machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Learn-with-Sumit/batch-3-assignment-4-lws-ai-studio-Mr-Rafiqul-Islam.git
+git clone https://github.com/Mr-Rafiqul-Islam/mr-rafiqulthedev-img-generator-ai-studio.git
 
 
 ```
@@ -86,7 +86,7 @@ git clone https://github.com/Learn-with-Sumit/batch-3-assignment-4-lws-ai-studio
 ### 2. Navigate into the Project Directory
 
 ```
-cd batch-3-assignment-4-lws-ai-studio-Mr-Rafiqul-Islam
+cd mr-rafiqulthedev-img-generator-ai-studio
 
 ```
 
@@ -107,4 +107,3 @@ npm run dev
 The project will start at:
 http://localhost:5173
 
---------------Made with ❤️ as a part of Batch 3-----------------

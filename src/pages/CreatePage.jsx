@@ -8,7 +8,7 @@ export default function CreatePage() {
   
   return (
     <main className="relative z-10">
-      <SectionHeading text="Let's create a masterpiece, Alvian!"/>
+      <SectionHeading text="Let's create a masterpiece, Buddy!"/>
       <PromptInput/>
       <AdvanceSettings/>
       <ImagesResult/> 
